@@ -1,12 +1,12 @@
 Welcome to the Nepalese-News-Classifier-with-word2vec-model- wiki!
 # Dependencies
-pandas
-codecs
-numpy
-pickle
-sklearn
-gensim
-python 3+ to support unicode 
+1. pandas
+2. codecs
+3. numpy
+4. pickle
+5. sklearn
+6. gensim
+7. python 3+ to support unicode 
 goodNewsData.tar.gz contains csv file where each row contains a single Nepalese news article.
 
 

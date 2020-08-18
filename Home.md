@@ -1,5 +1,5 @@
 In this project, we scraped articles from several online Nepali news portals. Then, we experimented the dateset on different Machine learning classifiers.
-In next phase, we trained word2vec model on the training set of corpus and took sum of individual tokens to generate vector embedding of testing corpus. Then, we build a simple news recommendation engine that recommended news with closest euclidean distance
+In next phase, we trained word2vec model on the training set of corpus and took sum of individual tokens to generate vector embedding of testing corpus. Then, we build a simple news recommendataion engine that recommended news with closest euclidean distance
 
 Possible Improvements for the Classifier:
 * Use Language Model Pretrained on huge Nepalese Corpus

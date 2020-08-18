@@ -1,4 +1,14 @@
-Welcome to the Nepalese-News-Classifier-with-word2vec-model- wiki!
+In this project, we scraped articles from several online Nepali news portals. Then, we experimented the dateset on different Machine learning classifiers.
+In next phase, we trained word2vec model on the training set of corpus and took sum of individual tokens to generate vector embedding of testing corpus. Then, we build a simple news recommendation engine that recommended news with closest euclidean distance
+
+Possible Improvements for the Classifier:
+* Use Language Model Pretrained on huge Nepalese Corpus
+* Hierarchical Attention Network Architecture
+
+Possible Improvements for the generating word2vec based document embedding
+* Use weighted sum based on factors like IDF weights of tokens
+* Encoder layer of Pretrained Language Models
+
 # Dependencies
 1. pandas
 2. codecs
